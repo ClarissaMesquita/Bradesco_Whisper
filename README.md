@@ -1,5 +1,6 @@
 # Bradesco_Whisper
 AI Voice Assistant | Python | OpenAI Whisper (STT) | ChatGPT API (GPT-4) | Google Text-to-Speech (gTTS). Projeto de automação e conversação multi-idioma.
+Link: https://colab.research.google.com/drive/1mIFV8kBvosp_tg9v6pGQiQlq25ZSZI9p?usp=sharing
 
 🚀 Personalizações e Melhorias do Projeto
 
